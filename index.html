@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marumbo Golda Sibande | Electrical &amp; Embedded Hardware Engineer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="badge">HARDWARE &amp; EMBEDDED SYSTEMS PORTFOLIO</span>
+        <h1>MARUMBO GOLDA SIBANDE</h1>
+        <p class="subtitle">Electrical &amp; Embedded Hardware Engineer | PCB Design, Power Delivery, Sensing &amp; Control</p>
+      </div>
+      <nav class="main-nav">
+        <a href="#summary">Summary</a>
+        <a href="#projects">Case Studies</a>
+        <a href="#skills">Skills &amp; Lab</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Summary -->
+    <section id="summary" class="hero-card">
+      <div class="hero-meta">
+        <span><strong>Location:</strong> Lilongwe, Malawi (Open to Relocation to Zürich, Switzerland)</span>
+        <span><strong>Availability:</strong> Open to Hardware &amp; Robotics Engineering Roles</span>
+      </div>
+      <p class="lead">
+        Hands-on Electrical &amp; Embedded Systems Engineer with <strong>4+ years</strong> of progressive experience designing, prototyping, and debugging high-density digital, analog, and power electronic circuits from schematic capture to reliable hardware bring-up. Proficient in multi-layer PCB layout (Altium Designer, KiCad), motor actuation and force/tactile sensor interfacing, and embedded firmware integration (C, Embedded C, C++, Rust, Python, SystemVerilog).
+      </p>
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-val">+32%</div>
+          <div class="kpi-label">Analog Sensor Accuracy via Low-Noise Power &amp; AFE Design</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">-30%</div>
+          <div class="kpi-label">Prototype-to-Production Validation Cycle Time</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">-25%</div>
+          <div class="kpi-label">Edge Hardware Downtime via Automated Telemetry</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">4+ Yrs</div>
+          <div class="kpi-label">Schematic Capture, Multi-Layer PCB &amp; Bench Bring-Up</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2>Selected Hardware &amp; Embedded Case Studies</h2>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="pcb">PCB &amp; Power</button>
+          <button class="filter-btn" data-filter="embedded">Embedded &amp; HDL</button>
+          <button class="filter-btn" data-filter="testing">Bench &amp; HIL</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-category="pcb embedded">
+          <div class="project-top">
+            <div>
+              <span class="project-num">01</span>
+              <h3>High-Density Haptic Actuator &amp; Force-Sensing Controller Board</h3>
+            </div>
+            <span class="tag">Robotics &amp; Control | KiCad, C++, Rust</span>
+          </div>
+          <p class="project-desc">
+            Compact 4-layer impedance-controlled controller board integrating brushless DC (BLDC) motor gate drivers, quadrature motion encoder inputs, and high-resolution force/tactile sensing analog front-ends for closed-loop haptic actuation.
+          </p>
+          <div class="arch-diagram">
+            <div class="arch-title">System Power &amp; Signal Architecture</div>
+            <pre>[24V DC Bus] --&gt; [Isolated Buck Stages: 12V Gate | 5V Analog | 3.3V Digital]
+[Force/Tactile Bridge] --&gt; [Instrumentation Amp + Anti-Aliasing] --&gt; [24-Bit SPI ADC] --&gt; [MCU (C++/Rust FOC)]
+[Quadrature Encoder (A/B/Z)] --&gt; [Schmitt Conditioning] --&gt; [Hardware Timer] --&gt; [3-Phase Gate Driver -&gt; BLDC]</pre>
+          </div>
+          <ul class="project-bullets">
+            <li><strong>EMI &amp; Ground Partitioning:</strong> Isolated high-current motor switching planes from sensitive analog front-end traces with split ground return paths and Kelvin shunt sensing.</li>
+            <li><strong>Deterministic Protection:</strong> Implemented real-time current-sensing and sub-millisecond over-current shutdown loops in C++ and Rust.</li>
+            <li><strong>Bench Verification:</strong> Profiled phase current ripple, gate dead-time, and thermal stability under stall torque using a 4-channel oscilloscope and logic analyzer.</li>
+          </ul>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="pcb testing">
+          <div class="project-top">
+            <div>
+              <span class="project-num">02</span>
+              <h3>Field-Deployed Industrial Telemetry &amp; Multi-Rail Power Module</h3>
+            </div>
+            <span class="tag">Skyband Malawi | Jun 2026 – Present</span>
+          </div>
+          <p class="project-desc">
+            End-to-end schematic capture, multi-layer PCB layout, and hardware bring-up for industrial field telemetry units featuring wide-input DC-DC power conversion and industrial bus interfaces (CAN, SPI, UART).
+          </p>
+          <ul class="project-bullets">
+            <li><strong>Signal Integrity (+32% Accuracy):</strong> Engineered low-noise power distribution and analog conditioning stages, cutting baseline ADC noise and raising measurement accuracy by 32%.</li>
+            <li><strong>Automated HIL Validation (-30% Cycle Time):</strong> Built embedded C/C++ drivers and Python test scripts to verify rail sequencing, actuator response, and bus fault recovery.</li>
+            <li><strong>Precision Bring-Up:</strong> Led board assembly, SMD hot-air rework, and root-cause bench debugging across continuous thermal and electrical load profiles.</li>
+          </ul>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="embedded testing">
+          <div class="project-top">
+            <div>
+              <span class="project-num">03</span>
+              <h3>Edge-Computing Power Diagnostics &amp; Automated Telemetry Harness</h3>
+            </div>
+            <span class="tag">Standard Bank Malawi | Jan 2024 – May 2026</span>
+          </div>
+          <p class="project-desc">
+            Hardware reliability engineering, backup-power diagnostics, and embedded security module support across distributed branch and ATM edge-computing deployments.
+          </p>
+          <ul class="project-bullets">
+            <li><strong>Predictive Fault Telemetry (-25% Downtime):</strong> Authored Python and C diagnostic harnesses to automate peripheral health checks, battery discharge tracking, and thermal alerting.</li>
+            <li><strong>Schematic &amp; FMEA Reviews:</strong> Delivered hardware schematic audits, standardized bench test protocols, and failure-mode documentation with vendor engineering teams.</li>
+          </ul>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card" data-category="embedded testing">
+          <div class="project-top">
+            <div>
+              <span class="project-num">04</span>
+              <h3>FPGA Digital Interface Verification &amp; Sensor Acquisition Pipeline</h3>
+            </div>
+            <span class="tag">HCLTech | Jul 2022 – Dec 2023</span>
+          </div>
+          <p class="project-desc">
+            Board bring-up support, digital protocol verification, and embedded firmware prototyping for multi-channel sensor data acquisition systems.
+          </p>
+          <ul class="project-bullets">
+            <li><strong>HDL Verification:</strong> Developed self-checking SystemVerilog testbenches and embedded C modules to verify SPI, I2C, and UART interface timing prior to hardware synthesis.</li>
+            <li><strong>Lab Stress Testing:</strong> Conducted power-on rail verification, logic analyzer bus decoding, and component-level thermal/voltage stress tests.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Matrix -->
+    <section id="skills" class="section">
+      <h2>Technical Competencies &amp; Lab Instrumentation</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>PCB Design &amp; Circuit Architecture</h3>
+          <p>Altium Designer, KiCad, Schematic Capture, High-Density Multi-Layer PCB Layout, Signal &amp; Power Integrity, DFM/DFA, BOM Optimization, IPC PCB Design Standards</p>
+        </div>
+        <div class="skill-card">
+          <h3>Analog, Digital &amp; Power Electronics</h3>
+          <p>DC-DC Power Delivery &amp; Regulation, Motor Drive &amp; Actuation Electronics, Low-Noise Analog Front-Ends, Tactile/Force Sensing &amp; Motion Encoders, Fault-Tolerant &amp; Safety-Critical Design</p>
+        </div>
+        <div class="skill-card">
+          <h3>Programming, Embedded &amp; HDL Languages</h3>
+          <p>C, Embedded C, C++, Rust, Python, SystemVerilog, Verilog, VHDL, ARM Assembly, MATLAB/Simulink, Bash/Shell Scripting, Tcl, LabVIEW</p>
+        </div>
+        <div class="skill-card">
+          <h3>Protocols &amp; Bench Instrumentation</h3>
+          <p>SPI, I2C, UART, CAN/CAN-FD, EtherCAT, Oscilloscopes, Logic Analyzers, Benchtop Power Supplies, Multimeters, Precision SMD Soldering &amp; Rework</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section">
+      <h2>Experience, Education &amp; Languages</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <strong>Electrical &amp; Embedded Hardware Engineer — Skyband Malawi</strong>
+            <span>Jun 2026 – Present | Lilongwe, Malawi</span>
+          </div>
+          <p>Custom multi-layer PCB design (Altium/KiCad), low-noise power delivery, bench bring-up, and C/C++/Python HIL verification.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <strong>Hardware &amp; Systems Integration Analyst (Part-Time / Remote) — Standard Bank Malawi</strong>
+            <span>Jan 2024 – May 2026 | Lilongwe, Malawi</span>
+          </div>
+          <p>Edge hardware reliability, power-backup diagnostics, embedded security modules, and Python/C automated telemetry.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <strong>Electronics &amp; Systems Engineering Specialist (Intern / Part-Time) — HCLTech</strong>
+            <span>Jul 2022 – Dec 2023 | Noida / Greater Noida, India</span>
+          </div>
+          <p>PCB inspection, benchtop power-on verification, logic analyzer debugging, embedded C firmware, and SystemVerilog testbenches.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <strong>B.Sc. in Computer Science (Embedded Systems &amp; Hardware Focus) — Sharda University</strong>
+            <span>2022 – 2026 | Greater Noida, India</span>
+          </div>
+          <p><strong>Spoken Languages:</strong> English (Fluent), Chichewa (Native), Tumbuka (Native), Hindi (Conversational), German (Basic – A1/A2).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-card">
+      <h2>Contact &amp; Relocation Details</h2>
+      <p>Available for Electrical, Hardware, and Embedded Systems Engineering roles in <strong>Zürich, Switzerland</strong> or internationally.</p>
+      <div class="contact-links">
+        <span><strong>Email:</strong> <a href="mailto:malusibande16@gmail.com">malusibande16@gmail.com</a></span>
+        <span><strong>Phone:</strong> +265 999 848 991</span>
+        <span><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/marumbo-sibande-70b6272a7" target="_blank" rel="noopener">linkedin.com/in/marumbo-sibande-70b6272a7</a></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Marumbo Golda Sibande — Electrical &amp; Embedded Hardware Engineering Portfolio</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
